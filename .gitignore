@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+target/
+.vercel/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+!**/.env.example
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

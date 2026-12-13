@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --orbis-black: #05070a;
+  --orbis-graphite: #0e1318;
+  --orbis-graphite-elevated: #161d24;
+  --orbis-teal: #2d8b8f;
+  --orbis-teal-deep: #1b5e63;
+  --orbis-silver: #cbd5e1;
+  --orbis-silver-muted: #94a3b8;
+  --orbis-silver-bright: #e8eef5;
+  --orbis-electric: #38bdf8;
+  --orbis-electric-deep: #0ea5e9;
+}
+
+@theme inline {
+  --font-display: var(--font-syne), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--orbis-black);
+  color: var(--orbis-silver-bright);
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--orbis-black);
+  color: var(--orbis-silver-bright);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(56, 189, 248, 0.28);
+  color: #e8eef5;
+}
+
+.font-display {
+  font-family: var(--font-syne), system-ui, sans-serif;
+}
+
+.font-mono-label {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(203, 213, 225, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtle-float 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-subtle-float {
+    animation: none !important;
+  }
+}
