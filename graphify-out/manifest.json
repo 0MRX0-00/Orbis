@@ -78,27 +78,27 @@
     "semantic_hash": ""
   },
   "frontend/src/app/layout.tsx": {
-    "mtime": 1797165233.6356547,
-    "seen": 1797165646.4469223,
-    "ast_hash": "83943a71320b3272d82cdf0892d5e30c",
+    "mtime": 1797171335.8555377,
+    "seen": 1797171392.572126,
+    "ast_hash": "694c8832a2480b29ca96e01959be078e",
     "semantic_hash": ""
   },
   "frontend/src/app/page.tsx": {
-    "mtime": 1797165248.5282128,
-    "seen": 1797165646.4469223,
+    "mtime": 1797171335.8709097,
+    "seen": 1797171392.572126,
     "ast_hash": "ab938055f6fd65dca52cec9b586d5dc9",
     "semantic_hash": ""
   },
   "frontend/src/app/robots.ts": {
-    "mtime": 1797164224.1270573,
-    "seen": 1797165646.4469223,
-    "ast_hash": "723bfff0ef3a6bbbb1bdd696cdfcb5ad",
+    "mtime": 1797171335.8709097,
+    "seen": 1797171392.572126,
+    "ast_hash": "73b1e876d89664fe6eed1ef0fddb8e8b",
     "semantic_hash": ""
   },
   "frontend/src/app/sitemap.ts": {
-    "mtime": 1797164224.3050764,
-    "seen": 1797165646.4469223,
-    "ast_hash": "95293fcf803b8a751924fcf4d5d78773",
+    "mtime": 1797171335.8740792,
+    "seen": 1797171392.572126,
+    "ast_hash": "7a56e46bdc89d1775b1d9ba746fc3742",
     "semantic_hash": ""
   },
   "frontend/src/app/work/[slug]/page.tsx": {
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/motion/RevealText.tsx": {
-    "mtime": 1797164225.5227292,
-    "seen": 1797165646.4469223,
-    "ast_hash": "85810eefcfcc9fd501c332c62cd5729e",
+    "mtime": 1797171316.3266146,
+    "seen": 1797171392.5757155,
+    "ast_hash": "2a5336d7114c72d58f7f3eb461b556d0",
     "semantic_hash": ""
   },
   "frontend/src/components/motion/ScrollProgress.tsx": {
@@ -156,15 +156,15 @@
     "semantic_hash": ""
   },
   "frontend/src/components/motion/usePrefersReducedMotion.ts": {
-    "mtime": 1797164224.525432,
-    "seen": 1797165646.4469223,
-    "ast_hash": "670864d1a69868bf1aea96a975396884",
+    "mtime": 1797171316.2508087,
+    "seen": 1797171392.5757155,
+    "ast_hash": "c7cb48f5802844c2cf30f801d57682a5",
     "semantic_hash": ""
   },
   "frontend/src/components/sections/AboutSection.tsx": {
-    "mtime": 1797165259.132377,
-    "seen": 1797165646.4469223,
-    "ast_hash": "e321180422ed7b6da19a665887b779a0",
+    "mtime": 1797171316.3560686,
+    "seen": 1797171392.5757155,
+    "ast_hash": "139959eedc92376c33acbef475fd8727",
     "semantic_hash": ""
   },
   "frontend/src/components/sections/CaseStudyView.tsx": {
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/sections/HeroSection.tsx": {
-    "mtime": 1797165232.7514958,
-    "seen": 1797165646.4469223,
-    "ast_hash": "4eedc7cc6fd1171a00849bf2228dc188",
+    "mtime": 1797171316.340486,
+    "seen": 1797171392.5757155,
+    "ast_hash": "5938f4ddd7c901102f66bf03eb2478d7",
     "semantic_hash": ""
   },
   "frontend/src/components/sections/PortfolioSection.tsx": {
@@ -204,15 +204,15 @@
     "semantic_hash": ""
   },
   "frontend/src/components/three/CameraRig.tsx": {
-    "mtime": 1797165276.4658616,
-    "seen": 1797165646.4469223,
-    "ast_hash": "bb286efcf4681c9ef73d94583c7e5ccd",
+    "mtime": 1797171316.3822906,
+    "seen": 1797171392.5757155,
+    "ast_hash": "678017218d405c8ce58aea2f0c06e496",
     "semantic_hash": ""
   },
   "frontend/src/components/three/ParticleField.tsx": {
-    "mtime": 1797165483.47762,
-    "seen": 1797165646.4469223,
-    "ast_hash": "1e256f9d4be00e7638ea76a893b3cb61",
+    "mtime": 1797171316.3822906,
+    "seen": 1797171392.5757155,
+    "ast_hash": "b10bd9aeb7ea9cccac01859a1305455a",
     "semantic_hash": ""
   },
   "frontend/src/components/three/PortfolioWorlds3D.tsx": {
@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/three/UniverseCanvas.tsx": {
-    "mtime": 1797165483.5176597,
-    "seen": 1797165646.4469223,
-    "ast_hash": "310be1e7e8281a4b4d9fb56e538d2548",
+    "mtime": 1797171335.7230997,
+    "seen": 1797171392.5757155,
+    "ast_hash": "5a6643ee94a5223f6ba86112a9f69cc7",
     "semantic_hash": ""
   },
   "frontend/src/components/three/shaders.ts": {
@@ -252,15 +252,15 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/universeStore.ts": {
-    "mtime": 1797165233.547807,
-    "seen": 1797165646.4469223,
-    "ast_hash": "129161f1e0c5f53889550db2611467bd",
+    "mtime": 1797171316.371755,
+    "seen": 1797171392.5757155,
+    "ast_hash": "3adaa25c148eed69fec6bb17936683a6",
     "semantic_hash": ""
   },
   "frontend/tsconfig.json": {
-    "mtime": 1797164084.8311965,
-    "seen": 1797165646.4469223,
-    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
+    "mtime": 1797171389.072669,
+    "seen": 1797171392.5757155,
+    "ast_hash": "69a4968e3b264149da62c9625dc3e7dd",
     "semantic_hash": ""
   },
   "README.md": {

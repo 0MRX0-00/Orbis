@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { CONCEPT_PROJECTS } from "@/config/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://orbis-destroyers7.vercel.app";
   const now = new Date();
 
   const workRoutes: MetadataRoute.Sitemap = CONCEPT_PROJECTS.map((project) => ({

@@ -38,9 +38,10 @@ export default function CameraRig() {
       pointerX,
       pointerY,
       isTouchDevice,
+      reducedMotion,
     } = universeState;
 
-    const pScale = isTouchDevice ? 0.22 : 0.48;
+    const pScale = (isTouchDevice ? 0.22 : 0.48) * (reducedMotion ? 0.35 : 1);
     smoothPointerRef.current.x = THREE.MathUtils.lerp(
       smoothPointerRef.current.x,
       pointerX * pScale,

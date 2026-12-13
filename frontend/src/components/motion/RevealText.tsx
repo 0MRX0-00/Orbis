@@ -24,17 +24,17 @@ export function RevealText({
   const reducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
-    if (reducedMotion || !containerRef.current) return;
+    if (!containerRef.current) return;
     const words = containerRef.current.querySelectorAll(".reveal-word");
     const ctx = gsap.context(() => {
       gsap.fromTo(
         words,
-        { yPercent: 110, opacity: 0 },
+        { yPercent: reducedMotion ? 0 : 110, opacity: 0 },
         {
           yPercent: 0,
           opacity: 1,
-          duration: 0.75,
-          stagger: 0.045,
+          duration: reducedMotion ? 0.3 : 0.75,
+          stagger: reducedMotion ? 0 : 0.045,
           delay,
           ease: "power3.out",
           scrollTrigger: {

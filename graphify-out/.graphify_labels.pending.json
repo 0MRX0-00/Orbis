@@ -10,8 +10,7 @@
   "8": "AppConfig",
   "9": "frontend/README.md",
   "10": "AGENTS.md",
-  "11": "next.config.ts",
-  "12": "robots.ts",
+  "11": "site.ts",
   "13": "mod.rs",
   "14": "orbis-backend"
 }

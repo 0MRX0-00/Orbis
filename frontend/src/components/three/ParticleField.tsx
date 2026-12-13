@@ -181,7 +181,7 @@ export default function ParticleField({ isMobile }: ParticleFieldProps) {
     const trailPoints = trailPointsRef.current;
     if (!trailPoints) return;
 
-    const showTrail = !isMobile && !isTouchDevice;
+    const showTrail = !isMobile && !isTouchDevice && !universeState.reducedMotion;
     trailPoints.visible = showTrail;
     if (!showTrail) return;
 

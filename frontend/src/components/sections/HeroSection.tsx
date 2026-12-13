@@ -13,13 +13,14 @@ export function HeroSection() {
   const isTouchDevice = useUniverseSelector((s) => s.isTouchDevice);
 
   useEffect(() => {
-    if (reducedMotion || !sectionRef.current) return;
+    if (!sectionRef.current) return;
 
     const ctx = gsap.context(() => {
       gsap.from(".hero-entry", {
-        y: 22,
-        duration: 0.75,
-        stagger: 0.1,
+        y: reducedMotion ? 0 : 22,
+        opacity: reducedMotion ? 0 : 1,
+        duration: reducedMotion ? 0.3 : 0.75,
+        stagger: reducedMotion ? 0 : 0.1,
         ease: "power3.out",
         clearProps: "transform",
       });

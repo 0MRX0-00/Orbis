@@ -16,6 +16,7 @@ export interface UniverseState {
   pointerY: number;
   pointerVelocity: number;
   isTouchDevice: boolean;
+  reducedMotion: boolean;
 }
 
 const INITIAL_UNIVERSE_STATE: UniverseState = Object.freeze({
@@ -30,6 +31,7 @@ const INITIAL_UNIVERSE_STATE: UniverseState = Object.freeze({
   pointerY: 0,
   pointerVelocity: 0,
   isTouchDevice: false,
+  reducedMotion: false,
 });
 
 export const universeState: UniverseState = { ...INITIAL_UNIVERSE_STATE };

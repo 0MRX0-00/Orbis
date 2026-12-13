@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { Component, useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import type { ReactNode } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import { PORTFOLIO_WORLDS } from "@/config/site";
@@ -14,6 +15,29 @@ import ServicesObjects3D from "./ServicesObjects3D";
 import { DOME_FRAGMENT_SHADER, DOME_VERTEX_SHADER } from "./shaders";
 
 const emptySubscribe = () => () => {};
+
+class CanvasBoundary extends Component<
+  { children: ReactNode },
+  { failed: boolean }
+> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    return this.state.failed ? <UniverseFallback /> : this.props.children;
+  }
+}
+
+// Scales the shared clock so reduced-motion runs the same scene at a calmer pace.
+function ClockScaler({ scale }: { scale: number }) {
+  const acc = useRef(0);
+  useFrame((state, delta) => {
+    acc.current += Math.min(delta, 0.1) * scale;
+    state.clock.elapsedTime = acc.current;
+  }, -1000);
+  return null;
+}
 
 function checkWebGLAvailable(): boolean {
   if (typeof window === "undefined") return false;
@@ -281,16 +305,24 @@ export default function UniverseCanvas() {
     };
   }, []);
 
-  if (!webGLSupported || reducedMotion) {
+  useEffect(() => {
+    setUniverseState({ reducedMotion });
+  }, [reducedMotion]);
+
+  if (!webGLSupported) {
     return <UniverseFallback />;
   }
 
   return (
     <div
-      className="fixed inset-0 z-0 pointer-events-none"
+      className="fixed inset-0 z-0 h-[100lvh] pointer-events-none"
       aria-hidden="true"
     >
+      <CanvasBoundary>
       <Canvas
+        onCreated={({ gl }) => {
+          gl.domElement.addEventListener("webglcontextlost", (e) => e.preventDefault());
+        }}
         dpr={isMobile ? [1, 1.25] : [1, 1.5]}
         frameloop={tabHidden ? "never" : "always"}
         camera={{ position: [0, 0, 5.5], fov: 44, near: 0.1, far: 120 }}
@@ -307,6 +339,7 @@ export default function UniverseCanvas() {
         <pointLight position={[3, 2, -12]} intensity={2.2} color="#38bdf8" />
         <pointLight position={[-3, 1, -21]} intensity={1.8} color="#2d8b8f" />
 
+        <ClockScaler scale={reducedMotion ? 0.35 : 1} />
         <SceneAtmosphere />
         <CameraRig />
         <ResonantCore isMobile={isMobile} />
@@ -314,6 +347,7 @@ export default function UniverseCanvas() {
         <PortfolioWorlds3D isMobile={isMobile} />
         <ServicesObjects3D isMobile={isMobile} />
       </Canvas>
+      </CanvasBoundary>
     </div>
   );
 }

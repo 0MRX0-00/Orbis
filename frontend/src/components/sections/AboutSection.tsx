@@ -14,14 +14,14 @@ export function AboutSection() {
   const reducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
-    if (reducedMotion || !sectionRef.current) return;
+    if (!sectionRef.current) return;
 
     const ctx = gsap.context(() => {
       gsap.from(".about-reveal-item", {
-        y: 24,
+        y: reducedMotion ? 0 : 24,
         opacity: 0,
-        duration: 0.75,
-        stagger: 0.1,
+        duration: reducedMotion ? 0.3 : 0.75,
+        stagger: reducedMotion ? 0 : 0.1,
         ease: "power3.out",
         scrollTrigger: {
           trigger: sectionRef.current,
