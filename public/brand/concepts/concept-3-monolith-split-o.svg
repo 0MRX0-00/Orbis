@@ -1,0 +1,15 @@
+<svg width="240" height="240" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>ORBiS Concept 3 — The Monolith Split-O</title>
+  <!-- Upper-left Swiss disc half -->
+  <path
+    d="M 8.1 24.9 A 12 12 0 0 1 24.9 8.1 L 8.1 24.9 Z"
+    fill="#111110"
+  />
+  <!-- Lower-right Swiss disc half -->
+  <path
+    d="M 27.9 11.1 A 12 12 0 0 1 11.1 27.9 L 27.9 11.1 Z"
+    fill="#111110"
+  />
+  <!-- Diagonal channel accent dot -->
+  <circle cx="24" cy="12" r="2.4" fill="#D94826" />
+</svg>

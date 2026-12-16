@@ -1,0 +1,19 @@
+<svg width="240" height="240" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>ORBiS Concept 1 — The Eccentric Aperture</title>
+  <!-- Upper-left precision-cut arc, slightly offset -->
+  <path
+    d="M 8.5 23.5 A 11.5 11.5 0 0 1 24.2 8.2"
+    stroke="#111110"
+    stroke-width="2.4"
+    stroke-linecap="square"
+  />
+  <!-- Lower-right precision-cut arc, slightly offset -->
+  <path
+    d="M 27.5 12.5 A 11.5 11.5 0 0 1 11.8 27.8"
+    stroke="#111110"
+    stroke-width="2.4"
+    stroke-linecap="square"
+  />
+  <!-- Solid Vermilion orbital dot -->
+  <circle cx="19.5" cy="16.5" r="3.2" fill="#D94826" />
+</svg>

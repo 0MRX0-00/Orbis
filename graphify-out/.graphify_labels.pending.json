@@ -1,16 +1,14 @@
 {
-  "0": "site.ts",
-  "1": "contact.rs",
-  "2": "UniverseCanvas.tsx",
-  "3": "package.json",
-  "4": "environment",
-  "5": "layout.tsx",
-  "6": "compilerOptions",
-  "7": "Orbis — Creative Digital Agency Platform",
-  "8": "AppConfig",
-  "9": "frontend/README.md",
-  "10": "AGENTS.md",
-  "11": "site.ts",
-  "13": "mod.rs",
-  "14": "orbis-backend"
+  "1": "package.json",
+  "2": "Button.tsx",
+  "3": "react",
+  "4": "WorkCatalog.tsx",
+  "5": "compilerOptions",
+  "6": "contact.ts",
+  "7": "WorkflowVisualizer.tsx",
+  "8": "eslint.config.mjs",
+  "9": "ORBiS Brand Guidelines",
+  "10": "ORBiS — Web Design & Business Automation Studio",
+  "11": "postcss.config.mjs",
+  "12": "next"
 }

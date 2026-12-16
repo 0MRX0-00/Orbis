@@ -1,0 +1,27 @@
+<svg width="200" height="44" viewBox="0 0 200 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>ORBiS — Primary Logo (Dark)</title>
+  <g transform="translate(4, 4)">
+    <path
+      d="M 8.5 23.5 A 11.5 11.5 0 0 1 24.2 8.2"
+      stroke="#111110"
+      stroke-width="2.4"
+      stroke-linecap="square"
+    />
+    <path
+      d="M 27.5 12.5 A 11.5 11.5 0 0 1 11.8 27.8"
+      stroke="#111110"
+      stroke-width="2.4"
+      stroke-linecap="square"
+    />
+    <circle cx="19.5" cy="16.5" r="3.2" fill="#D94826" />
+  </g>
+  <text
+    x="50"
+    y="31"
+    fill="#111110"
+    font-family="'DM Sans', ui-sans-serif, system-ui, sans-serif"
+    font-size="26"
+    font-weight="600"
+    letter-spacing="-0.03em"
+  >ORB<tspan font-family="'Instrument Serif', ui-serif, Georgia, serif" font-style="italic" font-weight="400">i</tspan>S</text>
+</svg>

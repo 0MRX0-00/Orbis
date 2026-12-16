@@ -1,0 +1,27 @@
+<svg width="240" height="240" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>ORBiS Concept 2 — The Interlocked Conduit</title>
+  <!-- First stadium track rotated 45deg -->
+  <rect
+    x="10.5"
+    y="5.5"
+    width="15"
+    height="25"
+    rx="7.5"
+    transform="rotate(45 18 18)"
+    stroke="#111110"
+    stroke-width="2.2"
+  />
+  <!-- Second stadium track rotated 135deg with subtle break -->
+  <rect
+    x="10.5"
+    y="5.5"
+    width="15"
+    height="25"
+    rx="7.5"
+    transform="rotate(135 18 18)"
+    stroke="#111110"
+    stroke-width="2.2"
+  />
+  <!-- Central Vermilion node -->
+  <circle cx="18" cy="18" r="2.6" fill="#D94826" />
+</svg>
